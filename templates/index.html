@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Эмулятор датчиков ресторана</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Интерфейс для мониторинга и управления рестораном</h1>
+
+
+
+        <div class="command-section">
+            <h3>Автоматическое управление</h3>
+            <p>Обогреватель: <span id="heater_state"></span></p>
+            <p>Увлажнитель: <span id="humidifier_state"></span></p>
+            <h3>Управление системами</h3>
+            <input type="text" id="command_input" placeholder="Введите команду (например: set_temp 22)">
+            <button id="send_command">Отправить команду</button>
+            <div id="command_status"></div>
+        </div>
+
+        <!-- Кнопки и поля для данных -->
+        <h3>Климат-контроль</h3>
+        <p>Температура: <span id="climat_temperature">Загрузка...</span>°C</p>
+        <p>Влажность: <span id="climat_humidity">Загрузка...</span>%</p>
+
+        <h3>Управление освещением</h3>
+        <p>Состояние света: <span id="light_state">Загрузка...</span></p>
+
+        <h3>Отзывы клиентов</h3>
+        <p>Очень хороших: <span id="feedback_very_good">Загрузка...</span></p>
+        <p>Хороших: <span id="feedback_good">Загрузка...</span></p>
+        <p>Обычных: <span id="feedback_normal">Загрузка...</span></p>
+        <p>Плохих: <span id="feedback_bad">Загрузка...</span></p>
+        <p>Очень плохих: <span id="feedback_very_bad">Загрузка...</span></p>
+
+        <h3>Статус заказов</h3>
+        <ul id="order_statuses">
+            <li>Загрузка...</li>
+        </ul>
+    </div>
+</body>
+</html>
